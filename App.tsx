@@ -5,6 +5,7 @@ import FlatCards from './src/components/FlatCards';
 import ElevatedCards from './src/components/ElevatedCards';
 import FancyCard from './src/components/FancyCard';
 import ActionCard from './src/components/ActionCard';
+import ContactList from './src/components/ContactList';
 
 const App = () => {
   return (
@@ -13,6 +14,7 @@ const App = () => {
         <FlatCards />
         <ElevatedCards />
         <FancyCard />
+        <ContactList />
         <ActionCard />
       </ScrollView>
     </SafeAreaView>
