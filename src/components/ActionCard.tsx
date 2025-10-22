@@ -39,7 +39,10 @@ export default function ActionCard() {
         </View>
         <View style={styles.footerContainer}>
           <TouchableOpacity onPress={() => openWebsite('https://google.com')}>
-            <Text style={styles.readMore}>Read More</Text>
+            <Text style={styles.socialLinks}>Read More</Text>
+          </TouchableOpacity>
+          <TouchableOpacity onPress={() => openWebsite('https://google.com')}>
+            <Text style={styles.socialLinks}>Follow Me</Text>
           </TouchableOpacity>
         </View>
       </View>
@@ -48,7 +51,11 @@ export default function ActionCard() {
 }
 
 const styles = StyleSheet.create({
-  headingText: {},
+  headingText: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    paddingHorizontal: 8,
+  },
   card: {
     width: 350,
     height: 360,
@@ -59,21 +66,37 @@ const styles = StyleSheet.create({
   cardElevated: {
     backgroundColor: '#b8b8b8',
     elevation: 3,
+    shadowColor: 'red',
   },
-  headerContainer: {},
+  headerContainer: {
+    height: 40,
+    flexDirection: 'row',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
   headerText: {
     margin: 8,
+    fontSize: 12,
+    fontWeight: 600,
   },
   cardImage: {
     height: 180,
   },
   bodyContainer: {
-    margin: 8,
+    padding: 8,
   },
   footerContainer: {
     marginHorizontal: 8,
+    flexDirection: 'row',
+    justifyContent: 'space-evenly',
+    alignItems: 'center',
   },
-  readMore: {
+  socialLinks: {
     color: '#2917ed',
+    fontSize: 12,
+    backgroundColor: '#fff',
+    paddingHorizontal: 16,
+    paddingVertical: 4,
+    borderRadius: 6
   },
 });
