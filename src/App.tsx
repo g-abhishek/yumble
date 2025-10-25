@@ -20,6 +20,7 @@ import DiceThree from '../assests/three.png';
 import DiceFour from '../assests/four.png';
 import DiceFive from '../assests/five.png';
 import DiceSix from '../assests/six.png';
+import ReactNativeHapticFeedback from 'react-native-haptic-feedback';
 
 const Dice = ({ imageUrl }: any) => {
   return (
@@ -35,6 +36,11 @@ function App() {
   const [diceImage, setDiceImage] = useState(DiceOne);
 
   const rollDiceOnTap = () => {
+    ReactNativeHapticFeedback.trigger('impactHeavy', {
+      enableVibrateFallback: true, // if haptic type isn't supported
+      ignoreAndroidSystemSettings: false, // bypass "Touch vibration" setting
+    });
+
     const randomNumber = Math.floor(Math.random() * 6);
 
     switch (randomNumber) {
