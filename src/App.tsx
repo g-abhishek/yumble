@@ -72,7 +72,7 @@ function App() {
         </View>
         <View style={styles.buttonContainer}>
           <FlatList
-            numColumns={3}
+            numColumns={2}
             data={CurrencyByRupee}
             keyExtractor={item => item.name}
             renderItem={({ item }) => (
@@ -115,7 +115,7 @@ const styles = StyleSheet.create({
     fontWeight: '800',
   },
   textInput: {
-    color: '#ffffff'
+    color: '#ffffff',
   },
   rupeesContainer: {
     display: 'flex',
